@@ -242,11 +242,3 @@ h2 {
   }
 }
 
-/* variante sem foto (sem-foto.html) */
-.sem-foto .hero-panel { padding-top: 40px; padding-bottom: 32px; }
-.sem-foto .hero-tag { margin-top: 0; }
-@media (min-width: 960px) {
-  .sem-foto .hero { justify-content: center; }
-  .sem-foto .hero-panel { padding-top: 48px; padding-bottom: 48px; }
-  .sem-foto .hero-tag { margin-top: 0; }
-}
